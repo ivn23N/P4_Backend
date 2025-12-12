@@ -1,0 +1,1 @@
+La pull request está mal dado que ambas ramas continen el codigo final
